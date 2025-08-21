@@ -1,0 +1,59 @@
+{
+  "version": "0.4",
+  "title": "Didgar Hero – Persian RTL",
+  "type": "section",
+  "content": [
+    {
+      "id": "hero-section",
+      "elType": "section",
+      "settings": {
+        "content_width": "boxed",
+        "structure": "40",
+        "background_background": "classic",
+        "background_color": "#efe7ff",
+        "_element_id": "didgar-hero"
+      },
+      "elements": [
+        {
+          "id": "hero-column",
+          "elType": "column",
+          "settings": {
+            "_column_size": 100
+          },
+          "elements": [
+            {
+              "id": "hero-heading",
+              "elType": "widget",
+              "widgetType": "heading",
+              "settings": {
+                "title": "سریع‌ترین راه به مطمئن‌ترین متخصص",
+                "header_size": "h1",
+                "align": "right"
+              }
+            },
+            {
+              "id": "hero-text",
+              "elType": "widget",
+              "widgetType": "text-editor",
+              "settings": {
+                "editor": "نیازت را توصیف کن؛ ما بهترین متخصص نزدیک تو را با هوش مصنوعی معرفی می‌کنیم.",
+                "align": "right"
+              }
+            },
+            {
+              "id": "hero-button",
+              "elType": "widget",
+              "widgetType": "button",
+              "settings": {
+                "text": "ثبت سفارش",
+                "alignment": "right",
+                "button_type": "success",
+                "size": "lg"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

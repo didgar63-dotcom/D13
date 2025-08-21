@@ -1,0 +1,55 @@
+
+/*
+ Theme Name: Didgar Astra Child
+ Theme URI: https://example.com/didgar
+ Description: Child theme for Astra tailored for Didgar Khadmat-Resan-e Bartar. Persian RTL + Vazirmatn font + Yahoo Purple brand palette.
+ Author: Didgar
+ Template: astra
+ Version: 1.0.0
+ Text Domain: didgar-astra-child
+*/
+
+/* Brand tokens */
+:root{
+  --didgar-brand: #410093; /* Yahoo Purple */
+  --didgar-brand-700: #2d0066;
+  --didgar-brand-500: #6000D3;
+  --didgar-brand-300: #8a49ff;
+  --didgar-brand-100: #efe7ff;
+  --didgar-bg: #ffffff;
+  --didgar-text: #0f0f0f;
+  --didgar-muted: #6b7280;
+  --didgar-success: #16a34a;
+  --didgar-warning: #f59e0b;
+  --didgar-danger: #ef4444;
+}
+
+/* Apply Vazirmatn globally */
+html, body, button, input, select, textarea {
+  font-family: 'Vazirmatn', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial, 'Noto Sans', 'Liberation Sans', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+  color: var(--didgar-text);
+}
+
+/* Primary buttons & links */
+a, .ast-button, .button, .wp-block-button__link, .menu-toggle, .ast-header-button-1 .ast-button {
+  background-color: var(--didgar-brand);
+  color: #fff !important;
+  border-radius: 12px;
+  border: 0;
+}
+a:hover, .ast-button:hover, .button:hover, .wp-block-button__link:hover {
+  background-color: var(--didgar-brand-500);
+  color: #fff !important;
+}
+
+/* Cards */
+.card, .wp-block-group, .elementor-widget-container {
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+}
+
+/* RTL helpers */
+html[dir="rtl"] .ml-2{ margin-right: .5rem; margin-left: 0; }
+html[dir="rtl"] .mr-2{ margin-left: .5rem; margin-right: 0; }
+html[dir="rtl"] .pl-4{ padding-right: 1rem; padding-left: 0; }
+html[dir="rtl"] .pr-4{ padding-left: 1rem; padding-right: 0; }

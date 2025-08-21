@@ -1,0 +1,41 @@
+
+/* Didgar brand layer for Elementor/Gutenberg */
+:root{
+  --didgar-brand: #410093;
+  --didgar-brand-500: #6000D3;
+  --didgar-brand-300: #8a49ff;
+  --didgar-brand-100: #efe7ff;
+  --didgar-text: #0f0f0f;
+  --didgar-muted: #6b7280;
+}
+
+body{
+  font-family: 'Vazirmatn', system-ui, -apple-system, Segoe UI, Roboto, 'Helvetica Neue', Arial !important;
+}
+
+.elementor-button, .e-button, .btn-primary{
+  background: var(--didgar-brand) !important;
+  color: #fff !important;
+  border-radius: 14px !important;
+  padding: 14px 20px !important;
+  border: none !important;
+}
+.elementor-button:hover{
+  background: var(--didgar-brand-500) !important;
+}
+
+.badge{
+  display:inline-block; padding:6px 10px; border-radius:999px; background:var(--didgar-brand-100); color:var(--didgar-brand);
+}
+
+.card{
+  border-radius: 20px; padding: 18px; box-shadow: 0 10px 30px rgba(0,0,0,.08);
+  background: #fff;
+}
+
+.hero-title{ font-size: clamp(28px, 5vw, 46px); font-weight: 800; line-height: 1.1; }
+.hero-sub{ font-size: clamp(16px, 3.2vw, 20px); color: var(--didgar-muted); }
+
+/* RTL helpers */
+html[dir="rtl"] .ml-2{ margin-right: .5rem; margin-left: 0; }
+html[dir="rtl"] .mr-2{ margin-left: .5rem; margin-right: 0; }

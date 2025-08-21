@@ -1,0 +1,63 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 2,
+  "settings": {
+    "typography": {
+      "fontFamilies": [
+        {
+          "fontFamily": "Vazirmatn, system-ui, -apple-system, Segoe UI, Roboto, Helvetica Neue, Arial",
+          "name": "Vazirmatn",
+          "slug": "vazirmatn"
+        }
+      ]
+    },
+    "color": {
+      "palette": [
+        {
+          "slug": "brand",
+          "name": "Didgar Brand",
+          "color": "#410093"
+        },
+        {
+          "slug": "brand-500",
+          "name": "Brand 500",
+          "color": "#6000D3"
+        },
+        {
+          "slug": "brand-300",
+          "name": "Brand 300",
+          "color": "#8a49ff"
+        },
+        {
+          "slug": "brand-100",
+          "name": "Brand 100",
+          "color": "#efe7ff"
+        },
+        {
+          "slug": "text",
+          "name": "Text",
+          "color": "#0f0f0f"
+        },
+        {
+          "slug": "bg",
+          "name": "Background",
+          "color": "#ffffff"
+        }
+      ]
+    },
+    "layout": {
+      "contentSize": "760px",
+      "wideSize": "1200px"
+    }
+  },
+  "styles": {
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--vazirmatn)"
+    },
+    "color": {
+      "text": "#0f0f0f",
+      "background": "#ffffff"
+    },
+    "blocks": {}
+  }
+}
